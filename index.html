@@ -2,10 +2,69 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+      <title>Ma premiere page</title>
+    <!-- Titre de la page-->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- lien vers la feuille de style-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <h1>test</h1>
+    <main>
+        <section>
+            <p>creation formulaire</p>
+            <form methode= "get" action="">
+            <p>
+                <label for="prenom">Votre prenom :</label>
+                <input type="text" name="prenom" placeholder="Votre prénom" size="30" maxlenght="20"></input>
+            </p>
+            <p><!--checkbox-->
+                Cochez les aliments que vous préféré :<br>
+                <input type="checkbox" name="frites" id="frites">
+                <label for="frites">Frites</label><br>
+                <input type="checkbox" name="steak" id="steak">
+                <label for="steak">Steak</label><br>
+                <input type="checkbox" name="Panini" id="Panini">
+                <label for="Panini">Panini</label><br>
+                <input type="checkbox" name="salade" id="salade">
+                <label for="salade">Salade</label>
+            </p>
+            <p><!--Radio-->
+            Veuillez indiquer la tranche d'age dans laquelle vous vous situez :<br>
+                <input type="radio" name="moins15" value="moins15" id="moins15">
+                <label for="frites">Frites</label><br>
+                <input type="radio" name="steak" id="steak">
+                <label for="steak">Steak</label><br>
+                <input type="radio" name="Panini" id="Panini">
+                <label for="Panini">Panini</label><br>
+                <input type="radio" name="salade" id="salade">
+                <label for="salade">Salade</label>
+            </p>
+            </form>
+            <form method="get" action="">
+                <p>
+                    <label for="pays"> De quel pays venez vous ?</label><br>
+                    <select name="pays" id="pays">
+                        <option value="sénégal">Sénegal</option>
+                        <option value="Royaume-uni">Royaume-uni</option>
+                        <option value="France"selected>France</option>
+                        <option value="Algerie">Algerie</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Vos coordonnées</legend><!-- Titre du fieldset -->
+                    <label for="nom">Quel est votre nom ?</label>
+                    <input type="text"name="nom" id="nom"><br>
+                    <label for="prenom">Quel est votre prenom ?</label>
+                    <input type="text"name="prenom" id="prenom"required><br><!--required-->
+                    <label for="email">Quel est votre email ?</label>
+                    <input type="text"name="email" id="email"><br>
+                </fieldset>
+                <p>Quel somptieux formulaire</p>
+                <input type="submit"value="validé">
+            </form>
+        </section>
+    </main>
 </body>
 </html>
