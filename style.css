@@ -138,3 +138,75 @@ h2 {
 display: flex;
 justify-content: space-evenly ;
 }
+
+.imagesectiontest{
+    width: 750px;
+}
+.section {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20ppx;
+    background: rgb(194, 172, 140);
+    border-radius: 8px;
+    text-align: center;
+}
+.section img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+.petit-texte {
+    font-size: 14px;
+    color: rgb(78, 16, 129);
+}
+.toggle-desc {
+    display: none;
+}
+
+.arrow-container {
+    margin: 15px 0;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.arrow-down {
+    font-size: 24px;
+    display: inline-block;
+    transition: trasform 0.5s;
+}
+
+.description-box {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    background: red;
+    border-radius: 5px;
+    padding: 0 15px;
+    margin: 10px 0;
+}
+
+.textboxblack{
+    color: black;
+}
+
+.toggle-desc:checked ~ .description-box{
+    max-height: 500px;
+    padding: 15px;
+}
+
+.toggle-desc:checked ~ .arrow-container .arrow-down{
+    transform: rotate(180deg);
+    transform: scale(1.5);
+}
+footer{
+    background-color: rgb(65, 49, 21);
+    padding: 30px 0 10px 0;
+    width: 100%;
+}
+
+.footer-logo img{
+    width: 150px;
+}
+.footer-links{
+   display: flex; 
+   justify-content: center;
+}
